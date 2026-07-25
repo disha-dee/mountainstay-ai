@@ -1,125 +1,151 @@
 # 🏔️ MountainStay AI
 
-An AI-powered Data Engineering platform for homestay analytics built using Databricks, PySpark, dbt, Streamlit and Gemini AI.
+An AI-powered analytics platform for homestay businesses built using Databricks, PySpark, Streamlit, and Gemini AI.
 
-## 📌 Overview
-
-MountainStay AI helps homestay owners understand booking trends, tourism demand, customer behaviour and business performance through an interactive analytics dashboard and an AI assistant.
-
-The project implements a modern Medallion Architecture (Bronze → Silver → Gold) and exposes business insights through Streamlit.
+MountainStay AI transforms raw booking data into business insights through a modern Medallion Architecture (Bronze → Silver → Gold) and provides an interactive dashboard for owners to monitor performance, tourism trends, weather, and business health.
 
 ---
 
-## 🚀 Features
+## ✨ Features
 
-- Bronze, Silver and Gold data pipelines
-- PySpark ETL in Databricks
-- Business KPI Dashboard
-- Tourism Analytics
-- Weather Insights
-- Area Performance
-- Booking Source Analytics
-- AI Business Assistant powered by Gemini
-- Docker Support
-- dbt Models
-
----
-
-## 🛠 Tech Stack
-
-- Python
-- PySpark
-- Databricks
-- SQL Warehouse
-- Streamlit
-- dbt
-- Docker
-- Gemini API
-- Git
+- 📊 Interactive Streamlit Dashboard
+- ⚡ PySpark ETL Pipeline
+- 🥉 Bronze → 🥈 Silver → 🥇 Gold Data Architecture
+- 🤖 AI Assistant powered by Gemini
+- 📈 Business Performance Analytics
+- 🌦️ Weather & Tourism Insights
+- 🏡 Homestay Performance Tracking
+- 📍 Area-wise Analytics
+- 💰 Revenue & Booking Source Analysis
 
 ---
 
-## 🏗 Architecture
+## 🛠️ Tech Stack
 
-```text
-Booking Data
-Weather Data
-Tourism Data
-        │
-        ▼
- Bronze Layer
-        │
-        ▼
- Silver Layer
-        │
-        ▼
- Gold Layer
-        │
-        ▼
- Databricks SQL Warehouse
-        │
-        ▼
- Streamlit Dashboard
-        │
-        ▼
- Gemini AI Assistant
+| Category | Technologies |
+|----------|--------------|
+| Language | Python |
+| Data Processing | PySpark |
+| Data Platform | Databricks |
+| Storage | Delta Lake |
+| Database | SQL |
+| Dashboard | Streamlit |
+| AI | Gemini API |
+| Version Control | Git & GitHub |
+
+---
+
+## 🏗️ Architecture
+
+```
+Raw Data
+    │
+    ▼
+Bronze Layer
+    │
+    ▼
+Silver Layer
+    │
+    ▼
+Gold Layer
+    │
+    ▼
+Streamlit Dashboard
+    │
+    ▼
+Gemini AI Assistant
 ```
 
 ---
 
-## 📊 Dashboard
+## 📸 Dashboard Preview
 
-### Executive Dashboard
+### Home
 
-> Add screenshot here
+![Home](docs/screenshots/home.png)
 
 ### Tourism Dashboard
 
-> Add screenshot here
+![Tourism](docs/screenshots/tourism.png)
+
+### Homestays
+
+![Homestays](docs/screenshots/homestays.png)
+
+### Weather Insights
+
+![Weather](docs/screenshots/weather.png)
+
+### Area Performance
+
+![Area](docs/screenshots/area.png)
+
+### Booking Source Analysis
+
+![Booking Source](docs/screenshots/booking_source.png)
+
+### Business Health
+
+![Business Health](docs/screenshots/health.png)
 
 ### AI Assistant
 
-> Add screenshot here
+![AI Assistant](docs/screenshots/assistant.png)
 
 ---
 
 ## 📂 Project Structure
 
 ```text
-src/
-streamlit/
-dbt/
-docker/
-data/
-docs/
+mountainstay-ai/
+├── data/
+├── docs/
+│   └── screenshots/
+├── streamlit/
+├── src/
+├── notebooks/
+├── requirements.txt
+└── README.md
 ```
 
 ---
 
-## ▶️ Run Locally
+## 🚀 Getting Started
+
+Clone the repository:
 
 ```bash
-git clone https://github.com/disha-dee/mountainstay-ai
-
+git clone https://github.com/your-username/mountainstay-ai.git
 cd mountainstay-ai
+```
 
-uv sync
+Install dependencies:
 
-uv run streamlit run streamlit/app.py
+```bash
+pip install -r requirements.txt
+```
+
+Run the application:
+
+```bash
+streamlit run streamlit/app.py
 ```
 
 ---
 
-## ⭐ Future Improvements
+## 🔮 Future Enhancements
 
-- Airflow orchestration
-- CI/CD
-- Unit testing
-- Deployment
-- Authentication
+- User authentication
+- Live weather integration
+- Real-time booking ingestion
+- Automated alerts
+- Booking demand forecasting
+- Cloud deployment
 
 ---
 
 ## 👩‍💻 Author
 
-Disha Chandra
+**Disha Chandra**
+
+If you found this project interesting, feel free to ⭐ the repository.
