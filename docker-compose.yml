@@ -1,0 +1,10 @@
+services:
+  mountainstay-ai:
+    build: .
+
+    container_name: mountainstay-ai
+
+    ports:
+      - "8501:8501"
+
+    restart: unless-stopped

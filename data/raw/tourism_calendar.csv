@@ -1,0 +1,366 @@
+date,season,tourism_season,summer_vacation,winter_vacation,demand_score,price_multiplier,holiday_name,is_holiday,local_event,event_importance,weekday,is_weekend,is_long_weekend,demand_level
+2026-01-01,Winter,Winter Rush,False,True,100,1.5,None,False,New Year Tourism,High,Thursday,False,False,Very High
+2026-01-02,Winter,Winter Rush,False,True,100,1.5,None,False,New Year Tourism,High,Friday,False,False,Very High
+2026-01-03,Winter,Winter Rush,False,True,110,1.5,None,False,New Year Tourism,High,Saturday,True,False,Very High
+2026-01-04,Winter,Winter Rush,False,True,90,1.5,None,False,None,None,Sunday,True,False,Very High
+2026-01-05,Winter,Winter Rush,False,True,80,1.3,None,False,None,None,Monday,False,False,High
+2026-01-06,Winter,Normal,False,False,50,1.0,None,False,None,None,Tuesday,False,False,Medium
+2026-01-07,Winter,Normal,False,False,50,1.0,None,False,None,None,Wednesday,False,False,Medium
+2026-01-08,Winter,Normal,False,False,50,1.0,None,False,None,None,Thursday,False,False,Medium
+2026-01-09,Winter,Normal,False,False,50,1.0,None,False,None,None,Friday,False,False,Medium
+2026-01-10,Winter,Normal,False,False,60,1.0,None,False,None,None,Saturday,True,False,Medium
+2026-01-11,Winter,Normal,False,False,60,1.0,None,False,None,None,Sunday,True,False,Medium
+2026-01-12,Winter,Normal,False,False,50,1.0,None,False,None,None,Monday,False,False,Medium
+2026-01-13,Winter,Normal,False,False,50,1.0,None,False,None,None,Tuesday,False,False,Medium
+2026-01-14,Winter,Normal,False,False,50,1.0,None,False,None,None,Wednesday,False,False,Medium
+2026-01-15,Winter,Normal,False,False,50,1.0,None,False,None,None,Thursday,False,False,Medium
+2026-01-16,Winter,Normal,False,False,50,1.0,None,False,None,None,Friday,False,False,Medium
+2026-01-17,Winter,Normal,False,False,60,1.0,None,False,None,None,Saturday,True,False,Medium
+2026-01-18,Winter,Normal,False,False,60,1.0,None,False,None,None,Sunday,True,False,Medium
+2026-01-19,Winter,Normal,False,False,50,1.0,None,False,None,None,Monday,False,False,Medium
+2026-01-20,Winter,Normal,False,False,50,1.0,None,False,None,None,Tuesday,False,False,Medium
+2026-01-21,Winter,Normal,False,False,50,1.0,None,False,None,None,Wednesday,False,False,Medium
+2026-01-22,Winter,Normal,False,False,50,1.0,None,False,None,None,Thursday,False,False,Medium
+2026-01-23,Winter,Normal,False,False,50,1.0,None,False,None,None,Friday,False,False,Medium
+2026-01-24,Winter,Normal,False,False,80,1.3,None,False,None,None,Saturday,True,True,High
+2026-01-25,Winter,Normal,False,False,80,1.3,None,False,None,None,Sunday,True,True,High
+2026-01-26,Winter,Normal,False,False,85,1.3,Republic Day,True,None,None,Monday,False,True,High
+2026-01-27,Winter,Normal,False,False,50,1.0,None,False,None,None,Tuesday,False,False,Medium
+2026-01-28,Winter,Normal,False,False,50,1.0,None,False,None,None,Wednesday,False,False,Medium
+2026-01-29,Winter,Normal,False,False,50,1.0,None,False,None,None,Thursday,False,False,Medium
+2026-01-30,Winter,Normal,False,False,50,1.0,None,False,None,None,Friday,False,False,Medium
+2026-01-31,Winter,Normal,False,False,60,1.0,None,False,None,None,Saturday,True,False,Medium
+2026-02-01,Winter,Normal,False,False,60,1.0,None,False,None,None,Sunday,True,False,Medium
+2026-02-02,Winter,Normal,False,False,50,1.0,None,False,None,None,Monday,False,False,Medium
+2026-02-03,Winter,Normal,False,False,50,1.0,None,False,None,None,Tuesday,False,False,Medium
+2026-02-04,Winter,Normal,False,False,50,1.0,None,False,None,None,Wednesday,False,False,Medium
+2026-02-05,Winter,Normal,False,False,50,1.0,None,False,None,None,Thursday,False,False,Medium
+2026-02-06,Winter,Normal,False,False,50,1.0,None,False,None,None,Friday,False,False,Medium
+2026-02-07,Winter,Normal,False,False,60,1.0,None,False,None,None,Saturday,True,False,Medium
+2026-02-08,Winter,Normal,False,False,60,1.0,None,False,None,None,Sunday,True,False,Medium
+2026-02-09,Winter,Normal,False,False,50,1.0,None,False,None,None,Monday,False,False,Medium
+2026-02-10,Winter,Normal,False,False,50,1.0,None,False,None,None,Tuesday,False,False,Medium
+2026-02-11,Winter,Normal,False,False,50,1.0,None,False,None,None,Wednesday,False,False,Medium
+2026-02-12,Winter,Normal,False,False,50,1.0,None,False,None,None,Thursday,False,False,Medium
+2026-02-13,Winter,Normal,False,False,50,1.0,None,False,None,None,Friday,False,False,Medium
+2026-02-14,Winter,Normal,False,False,60,1.0,None,False,None,None,Saturday,True,False,Medium
+2026-02-15,Winter,Normal,False,False,75,1.3,Maha Shivaratri,True,None,None,Sunday,True,False,High
+2026-02-16,Winter,Normal,False,False,50,1.0,None,False,None,None,Monday,False,False,Medium
+2026-02-17,Winter,Normal,False,False,50,1.0,None,False,None,None,Tuesday,False,False,Medium
+2026-02-18,Winter,Normal,False,False,50,1.0,None,False,None,None,Wednesday,False,False,Medium
+2026-02-19,Winter,Normal,False,False,50,1.0,None,False,None,None,Thursday,False,False,Medium
+2026-02-20,Winter,Normal,False,False,50,1.0,None,False,None,None,Friday,False,False,Medium
+2026-02-21,Winter,Normal,False,False,60,1.0,None,False,None,None,Saturday,True,False,Medium
+2026-02-22,Winter,Normal,False,False,60,1.0,None,False,None,None,Sunday,True,False,Medium
+2026-02-23,Winter,Normal,False,False,50,1.0,None,False,None,None,Monday,False,False,Medium
+2026-02-24,Winter,Normal,False,False,50,1.0,None,False,None,None,Tuesday,False,False,Medium
+2026-02-25,Winter,Normal,False,False,50,1.0,None,False,None,None,Wednesday,False,False,Medium
+2026-02-26,Winter,Normal,False,False,50,1.0,None,False,None,None,Thursday,False,False,Medium
+2026-02-27,Winter,Normal,False,False,50,1.0,None,False,None,None,Friday,False,False,Medium
+2026-02-28,Winter,Normal,False,False,60,1.0,None,False,None,None,Saturday,True,False,Medium
+2026-03-01,Pleasant,Normal,False,False,60,1.0,None,False,None,None,Sunday,True,False,Medium
+2026-03-02,Pleasant,Normal,False,False,50,1.0,None,False,None,None,Monday,False,False,Medium
+2026-03-03,Pleasant,Normal,False,False,50,1.0,None,False,None,None,Tuesday,False,False,Medium
+2026-03-04,Pleasant,Normal,False,False,50,1.0,None,False,None,None,Wednesday,False,False,Medium
+2026-03-05,Pleasant,Normal,False,False,50,1.0,None,False,None,None,Thursday,False,False,Medium
+2026-03-06,Pleasant,Normal,False,False,50,1.0,None,False,None,None,Friday,False,False,Medium
+2026-03-07,Pleasant,Normal,False,False,60,1.0,None,False,None,None,Saturday,True,False,Medium
+2026-03-08,Pleasant,Normal,False,False,60,1.0,None,False,None,None,Sunday,True,False,Medium
+2026-03-09,Pleasant,Normal,False,False,50,1.0,None,False,None,None,Monday,False,False,Medium
+2026-03-10,Pleasant,Normal,False,False,50,1.0,None,False,None,None,Tuesday,False,False,Medium
+2026-03-11,Pleasant,Normal,False,False,50,1.0,None,False,None,None,Wednesday,False,False,Medium
+2026-03-12,Pleasant,Normal,False,False,50,1.0,None,False,None,None,Thursday,False,False,Medium
+2026-03-13,Pleasant,Normal,False,False,50,1.0,None,False,None,None,Friday,False,False,Medium
+2026-03-14,Pleasant,Normal,False,False,60,1.0,None,False,None,None,Saturday,True,False,Medium
+2026-03-15,Pleasant,Normal,False,False,60,1.0,None,False,None,None,Sunday,True,False,Medium
+2026-03-16,Pleasant,Normal,False,False,50,1.0,None,False,None,None,Monday,False,False,Medium
+2026-03-17,Pleasant,Normal,False,False,50,1.0,None,False,None,None,Tuesday,False,False,Medium
+2026-03-18,Pleasant,Normal,False,False,50,1.0,None,False,None,None,Wednesday,False,False,Medium
+2026-03-19,Pleasant,Normal,False,False,50,1.0,None,False,None,None,Thursday,False,False,Medium
+2026-03-20,Pleasant,Normal,False,False,50,1.0,None,False,None,None,Friday,False,False,Medium
+2026-03-21,Pleasant,Normal,False,False,75,1.3,Id-ul-Fitr (estimated),True,None,None,Saturday,True,False,High
+2026-03-22,Pleasant,Normal,False,False,60,1.0,None,False,None,None,Sunday,True,False,Medium
+2026-03-23,Pleasant,Normal,False,False,50,1.0,None,False,None,None,Monday,False,False,Medium
+2026-03-24,Pleasant,Normal,False,False,50,1.0,None,False,None,None,Tuesday,False,False,Medium
+2026-03-25,Pleasant,Normal,False,False,50,1.0,None,False,None,None,Wednesday,False,False,Medium
+2026-03-26,Pleasant,Normal,False,False,50,1.0,None,False,None,None,Thursday,False,False,Medium
+2026-03-27,Pleasant,Normal,False,False,50,1.0,None,False,None,None,Friday,False,False,Medium
+2026-03-28,Pleasant,Normal,False,False,60,1.0,None,False,None,None,Saturday,True,False,Medium
+2026-03-29,Pleasant,Normal,False,False,60,1.0,None,False,None,None,Sunday,True,False,Medium
+2026-03-30,Pleasant,Normal,False,False,50,1.0,None,False,None,None,Monday,False,False,Medium
+2026-03-31,Pleasant,Normal,False,False,65,1.0,Mahavir Jayanti,True,None,None,Tuesday,False,False,Medium
+2026-04-01,Pleasant,Normal,False,False,50,1.0,None,False,None,None,Wednesday,False,False,Medium
+2026-04-02,Pleasant,Normal,False,False,50,1.0,None,False,None,None,Thursday,False,False,Medium
+2026-04-03,Pleasant,Normal,False,False,85,1.3,Good Friday,True,None,None,Friday,False,True,High
+2026-04-04,Pleasant,Normal,False,False,80,1.3,None,False,None,None,Saturday,True,True,High
+2026-04-05,Pleasant,Normal,False,False,80,1.3,None,False,None,None,Sunday,True,True,High
+2026-04-06,Pleasant,Normal,False,False,50,1.0,None,False,None,None,Monday,False,False,Medium
+2026-04-07,Pleasant,Normal,False,False,50,1.0,None,False,None,None,Tuesday,False,False,Medium
+2026-04-08,Pleasant,Normal,False,False,50,1.0,None,False,None,None,Wednesday,False,False,Medium
+2026-04-09,Pleasant,Normal,False,False,50,1.0,None,False,None,None,Thursday,False,False,Medium
+2026-04-10,Pleasant,Normal,False,False,50,1.0,None,False,None,None,Friday,False,False,Medium
+2026-04-11,Pleasant,Normal,False,False,60,1.0,None,False,None,None,Saturday,True,False,Medium
+2026-04-12,Pleasant,Normal,False,False,60,1.0,None,False,None,None,Sunday,True,False,Medium
+2026-04-13,Pleasant,Normal,False,False,50,1.0,None,False,None,None,Monday,False,False,Medium
+2026-04-14,Pleasant,Normal,False,False,50,1.0,None,False,None,None,Tuesday,False,False,Medium
+2026-04-15,Pleasant,Normal,False,False,50,1.0,None,False,None,None,Wednesday,False,False,Medium
+2026-04-16,Pleasant,Normal,False,False,50,1.0,None,False,None,None,Thursday,False,False,Medium
+2026-04-17,Pleasant,Normal,False,False,50,1.0,None,False,None,None,Friday,False,False,Medium
+2026-04-18,Pleasant,Normal,False,False,60,1.0,None,False,None,None,Saturday,True,False,Medium
+2026-04-19,Pleasant,Normal,False,False,60,1.0,None,False,None,None,Sunday,True,False,Medium
+2026-04-20,Pleasant,Normal,False,False,50,1.0,None,False,None,None,Monday,False,False,Medium
+2026-04-21,Pleasant,Normal,False,False,50,1.0,None,False,None,None,Tuesday,False,False,Medium
+2026-04-22,Pleasant,Normal,False,False,50,1.0,None,False,None,None,Wednesday,False,False,Medium
+2026-04-23,Pleasant,Normal,False,False,50,1.0,None,False,None,None,Thursday,False,False,Medium
+2026-04-24,Pleasant,Normal,False,False,50,1.0,None,False,None,None,Friday,False,False,Medium
+2026-04-25,Pleasant,Normal,False,False,60,1.0,None,False,None,None,Saturday,True,False,Medium
+2026-04-26,Pleasant,Normal,False,False,60,1.0,None,False,None,None,Sunday,True,False,Medium
+2026-04-27,Pleasant,Normal,False,False,50,1.0,None,False,None,None,Monday,False,False,Medium
+2026-04-28,Pleasant,Normal,False,False,50,1.0,None,False,None,None,Tuesday,False,False,Medium
+2026-04-29,Pleasant,Normal,False,False,50,1.0,None,False,None,None,Wednesday,False,False,Medium
+2026-04-30,Pleasant,Normal,False,False,50,1.0,None,False,None,None,Thursday,False,False,Medium
+2026-05-01,Pleasant,Normal,False,False,85,1.3,Buddha Purnima,True,None,None,Friday,False,True,High
+2026-05-02,Pleasant,Normal,False,False,80,1.3,None,False,None,None,Saturday,True,True,High
+2026-05-03,Pleasant,Normal,False,False,80,1.3,None,False,None,None,Sunday,True,True,High
+2026-05-04,Pleasant,Normal,False,False,50,1.0,None,False,None,None,Monday,False,False,Medium
+2026-05-05,Pleasant,Normal,False,False,50,1.0,None,False,None,None,Tuesday,False,False,Medium
+2026-05-06,Pleasant,Normal,False,False,50,1.0,None,False,None,None,Wednesday,False,False,Medium
+2026-05-07,Pleasant,Normal,False,False,50,1.0,None,False,None,None,Thursday,False,False,Medium
+2026-05-08,Pleasant,Normal,False,False,50,1.0,None,False,None,None,Friday,False,False,Medium
+2026-05-09,Pleasant,Normal,False,False,60,1.0,None,False,None,None,Saturday,True,False,Medium
+2026-05-10,Pleasant,Normal,False,False,60,1.0,None,False,None,None,Sunday,True,False,Medium
+2026-05-11,Pleasant,Normal,False,False,50,1.0,None,False,None,None,Monday,False,False,Medium
+2026-05-12,Pleasant,Normal,False,False,50,1.0,None,False,None,None,Tuesday,False,False,Medium
+2026-05-13,Pleasant,Normal,False,False,50,1.0,None,False,None,None,Wednesday,False,False,Medium
+2026-05-14,Pleasant,Normal,False,False,50,1.0,None,False,None,None,Thursday,False,False,Medium
+2026-05-15,Summer,Peak Summer,True,False,80,1.3,None,False,None,None,Friday,False,False,High
+2026-05-16,Summer,Peak Summer,True,False,90,1.5,None,False,None,None,Saturday,True,False,Very High
+2026-05-17,Summer,Peak Summer,True,False,90,1.5,None,False,None,None,Sunday,True,False,Very High
+2026-05-18,Summer,Peak Summer,True,False,80,1.3,None,False,None,None,Monday,False,False,High
+2026-05-19,Summer,Peak Summer,True,False,80,1.3,None,False,None,None,Tuesday,False,False,High
+2026-05-20,Summer,Peak Summer,True,False,100,1.5,None,False,Summer Tourism Festival,High,Wednesday,False,False,Very High
+2026-05-21,Summer,Peak Summer,True,False,100,1.5,None,False,Summer Tourism Festival,High,Thursday,False,False,Very High
+2026-05-22,Summer,Peak Summer,True,False,100,1.5,None,False,Summer Tourism Festival,High,Friday,False,False,Very High
+2026-05-23,Summer,Peak Summer,True,False,110,1.5,None,False,Summer Tourism Festival,High,Saturday,True,False,Very High
+2026-05-24,Summer,Peak Summer,True,False,110,1.5,None,False,Summer Tourism Festival,High,Sunday,True,False,Very High
+2026-05-25,Summer,Peak Summer,True,False,100,1.5,None,False,Summer Tourism Festival,High,Monday,False,False,Very High
+2026-05-26,Summer,Peak Summer,True,False,100,1.5,None,False,Summer Tourism Festival,High,Tuesday,False,False,Very High
+2026-05-27,Summer,Peak Summer,True,False,100,1.5,None,False,Summer Tourism Festival,High,Wednesday,False,False,Very High
+2026-05-28,Summer,Peak Summer,True,False,115,1.5,Bakrid (estimated),True,Summer Tourism Festival,High,Thursday,False,False,Very High
+2026-05-29,Summer,Peak Summer,True,False,100,1.5,None,False,Summer Tourism Festival,High,Friday,False,False,Very High
+2026-05-30,Summer,Peak Summer,True,False,110,1.5,None,False,Summer Tourism Festival,High,Saturday,True,False,Very High
+2026-05-31,Summer,Peak Summer,True,False,110,1.5,None,False,Summer Tourism Festival,High,Sunday,True,False,Very High
+2026-06-01,Summer,Peak Summer,True,False,100,1.5,None,False,Summer Tourism Festival,High,Monday,False,False,Very High
+2026-06-02,Summer,Peak Summer,True,False,100,1.5,None,False,Summer Tourism Festival,High,Tuesday,False,False,Very High
+2026-06-03,Summer,Peak Summer,True,False,100,1.5,None,False,Summer Tourism Festival,High,Wednesday,False,False,Very High
+2026-06-04,Summer,Peak Summer,True,False,100,1.5,None,False,Summer Tourism Festival,High,Thursday,False,False,Very High
+2026-06-05,Summer,Peak Summer,True,False,100,1.5,None,False,Summer Tourism Festival,High,Friday,False,False,Very High
+2026-06-06,Summer,Peak Summer,True,False,110,1.5,None,False,Summer Tourism Festival,High,Saturday,True,False,Very High
+2026-06-07,Summer,Peak Summer,True,False,110,1.5,None,False,Summer Tourism Festival,High,Sunday,True,False,Very High
+2026-06-08,Summer,Peak Summer,True,False,100,1.5,None,False,Summer Tourism Festival,High,Monday,False,False,Very High
+2026-06-09,Summer,Peak Summer,True,False,100,1.5,None,False,Summer Tourism Festival,High,Tuesday,False,False,Very High
+2026-06-10,Summer,Peak Summer,True,False,100,1.5,None,False,Summer Tourism Festival,High,Wednesday,False,False,Very High
+2026-06-11,Summer,Peak Summer,True,False,80,1.3,None,False,None,None,Thursday,False,False,High
+2026-06-12,Summer,Peak Summer,True,False,80,1.3,None,False,None,None,Friday,False,False,High
+2026-06-13,Summer,Peak Summer,True,False,90,1.5,None,False,None,None,Saturday,True,False,Very High
+2026-06-14,Summer,Peak Summer,True,False,90,1.5,None,False,None,None,Sunday,True,False,Very High
+2026-06-15,Summer,Peak Summer,True,False,80,1.3,None,False,None,None,Monday,False,False,High
+2026-06-16,Summer,Peak Summer,True,False,80,1.3,None,False,None,None,Tuesday,False,False,High
+2026-06-17,Summer,Peak Summer,True,False,80,1.3,None,False,None,None,Wednesday,False,False,High
+2026-06-18,Summer,Peak Summer,True,False,80,1.3,None,False,None,None,Thursday,False,False,High
+2026-06-19,Summer,Peak Summer,True,False,80,1.3,None,False,None,None,Friday,False,False,High
+2026-06-20,Summer,Peak Summer,True,False,90,1.5,None,False,None,None,Saturday,True,False,Very High
+2026-06-21,Summer,Peak Summer,True,False,90,1.5,None,False,None,None,Sunday,True,False,Very High
+2026-06-22,Summer,Peak Summer,True,False,80,1.3,None,False,None,None,Monday,False,False,High
+2026-06-23,Summer,Peak Summer,True,False,80,1.3,None,False,None,None,Tuesday,False,False,High
+2026-06-24,Summer,Peak Summer,True,False,80,1.3,None,False,None,None,Wednesday,False,False,High
+2026-06-25,Summer,Peak Summer,True,False,80,1.3,None,False,None,None,Thursday,False,False,High
+2026-06-26,Summer,Peak Summer,True,False,115,1.5,Muharram (estimated),True,None,None,Friday,False,True,Very High
+2026-06-27,Summer,Peak Summer,True,False,110,1.5,None,False,None,None,Saturday,True,True,Very High
+2026-06-28,Summer,Peak Summer,True,False,110,1.5,None,False,None,None,Sunday,True,True,Very High
+2026-06-29,Summer,Peak Summer,True,False,80,1.3,None,False,None,None,Monday,False,False,High
+2026-06-30,Summer,Peak Summer,True,False,80,1.3,None,False,None,None,Tuesday,False,False,High
+2026-07-01,Monsoon,Off Season,False,False,30,0.8,None,False,None,None,Wednesday,False,False,Low
+2026-07-02,Monsoon,Off Season,False,False,30,0.8,None,False,None,None,Thursday,False,False,Low
+2026-07-03,Monsoon,Off Season,False,False,30,0.8,None,False,None,None,Friday,False,False,Low
+2026-07-04,Monsoon,Off Season,False,False,40,0.8,None,False,None,None,Saturday,True,False,Low
+2026-07-05,Monsoon,Off Season,False,False,40,0.8,None,False,None,None,Sunday,True,False,Low
+2026-07-06,Monsoon,Off Season,False,False,30,0.8,None,False,None,None,Monday,False,False,Low
+2026-07-07,Monsoon,Off Season,False,False,30,0.8,None,False,None,None,Tuesday,False,False,Low
+2026-07-08,Monsoon,Off Season,False,False,30,0.8,None,False,None,None,Wednesday,False,False,Low
+2026-07-09,Monsoon,Off Season,False,False,30,0.8,None,False,None,None,Thursday,False,False,Low
+2026-07-10,Monsoon,Off Season,False,False,30,0.8,None,False,None,None,Friday,False,False,Low
+2026-07-11,Monsoon,Off Season,False,False,40,0.8,None,False,None,None,Saturday,True,False,Low
+2026-07-12,Monsoon,Off Season,False,False,40,0.8,None,False,None,None,Sunday,True,False,Low
+2026-07-13,Monsoon,Off Season,False,False,30,0.8,None,False,None,None,Monday,False,False,Low
+2026-07-14,Monsoon,Off Season,False,False,30,0.8,None,False,None,None,Tuesday,False,False,Low
+2026-07-15,Monsoon,Off Season,False,False,30,0.8,None,False,None,None,Wednesday,False,False,Low
+2026-07-16,Monsoon,Off Season,False,False,30,0.8,None,False,None,None,Thursday,False,False,Low
+2026-07-17,Monsoon,Off Season,False,False,30,0.8,None,False,None,None,Friday,False,False,Low
+2026-07-18,Monsoon,Off Season,False,False,40,0.8,None,False,None,None,Saturday,True,False,Low
+2026-07-19,Monsoon,Off Season,False,False,40,0.8,None,False,None,None,Sunday,True,False,Low
+2026-07-20,Monsoon,Off Season,False,False,30,0.8,None,False,None,None,Monday,False,False,Low
+2026-07-21,Monsoon,Off Season,False,False,30,0.8,None,False,None,None,Tuesday,False,False,Low
+2026-07-22,Monsoon,Off Season,False,False,30,0.8,None,False,None,None,Wednesday,False,False,Low
+2026-07-23,Monsoon,Off Season,False,False,30,0.8,None,False,None,None,Thursday,False,False,Low
+2026-07-24,Monsoon,Off Season,False,False,30,0.8,None,False,None,None,Friday,False,False,Low
+2026-07-25,Monsoon,Off Season,False,False,40,0.8,None,False,None,None,Saturday,True,False,Low
+2026-07-26,Monsoon,Off Season,False,False,40,0.8,None,False,None,None,Sunday,True,False,Low
+2026-07-27,Monsoon,Off Season,False,False,30,0.8,None,False,None,None,Monday,False,False,Low
+2026-07-28,Monsoon,Off Season,False,False,30,0.8,None,False,None,None,Tuesday,False,False,Low
+2026-07-29,Monsoon,Off Season,False,False,30,0.8,None,False,None,None,Wednesday,False,False,Low
+2026-07-30,Monsoon,Off Season,False,False,30,0.8,None,False,None,None,Thursday,False,False,Low
+2026-07-31,Monsoon,Off Season,False,False,30,0.8,None,False,None,None,Friday,False,False,Low
+2026-08-01,Monsoon,Off Season,False,False,40,0.8,None,False,None,None,Saturday,True,False,Low
+2026-08-02,Monsoon,Off Season,False,False,40,0.8,None,False,None,None,Sunday,True,False,Low
+2026-08-03,Monsoon,Off Season,False,False,30,0.8,None,False,None,None,Monday,False,False,Low
+2026-08-04,Monsoon,Off Season,False,False,30,0.8,None,False,None,None,Tuesday,False,False,Low
+2026-08-05,Monsoon,Off Season,False,False,30,0.8,None,False,None,None,Wednesday,False,False,Low
+2026-08-06,Monsoon,Off Season,False,False,30,0.8,None,False,None,None,Thursday,False,False,Low
+2026-08-07,Monsoon,Off Season,False,False,30,0.8,None,False,None,None,Friday,False,False,Low
+2026-08-08,Monsoon,Off Season,False,False,40,0.8,None,False,None,None,Saturday,True,False,Low
+2026-08-09,Monsoon,Off Season,False,False,40,0.8,None,False,None,None,Sunday,True,False,Low
+2026-08-10,Monsoon,Off Season,False,False,30,0.8,None,False,None,None,Monday,False,False,Low
+2026-08-11,Monsoon,Off Season,False,False,30,0.8,None,False,None,None,Tuesday,False,False,Low
+2026-08-12,Monsoon,Off Season,False,False,30,0.8,None,False,None,None,Wednesday,False,False,Low
+2026-08-13,Monsoon,Off Season,False,False,30,0.8,None,False,None,None,Thursday,False,False,Low
+2026-08-14,Monsoon,Off Season,False,False,30,0.8,None,False,None,None,Friday,False,False,Low
+2026-08-15,Monsoon,Off Season,False,False,55,1.0,Independence Day,True,None,None,Saturday,True,False,Medium
+2026-08-16,Monsoon,Off Season,False,False,40,0.8,None,False,None,None,Sunday,True,False,Low
+2026-08-17,Monsoon,Off Season,False,False,30,0.8,None,False,None,None,Monday,False,False,Low
+2026-08-18,Monsoon,Off Season,False,False,30,0.8,None,False,None,None,Tuesday,False,False,Low
+2026-08-19,Monsoon,Off Season,False,False,30,0.8,None,False,None,None,Wednesday,False,False,Low
+2026-08-20,Monsoon,Off Season,False,False,30,0.8,None,False,None,None,Thursday,False,False,Low
+2026-08-21,Monsoon,Off Season,False,False,30,0.8,None,False,None,None,Friday,False,False,Low
+2026-08-22,Monsoon,Off Season,False,False,40,0.8,None,False,None,None,Saturday,True,False,Low
+2026-08-23,Monsoon,Off Season,False,False,40,0.8,None,False,None,None,Sunday,True,False,Low
+2026-08-24,Monsoon,Off Season,False,False,30,0.8,None,False,None,None,Monday,False,False,Low
+2026-08-25,Monsoon,Off Season,False,False,30,0.8,None,False,None,None,Tuesday,False,False,Low
+2026-08-26,Monsoon,Off Season,False,False,45,0.8,Milad-un-Nabi (estimated),True,None,None,Wednesday,False,False,Low
+2026-08-27,Monsoon,Off Season,False,False,30,0.8,None,False,None,None,Thursday,False,False,Low
+2026-08-28,Monsoon,Off Season,False,False,30,0.8,None,False,None,None,Friday,False,False,Low
+2026-08-29,Monsoon,Off Season,False,False,40,0.8,None,False,None,None,Saturday,True,False,Low
+2026-08-30,Monsoon,Off Season,False,False,40,0.8,None,False,None,None,Sunday,True,False,Low
+2026-08-31,Monsoon,Off Season,False,False,30,0.8,None,False,None,None,Monday,False,False,Low
+2026-09-01,Autumn,Pleasant Weather,False,False,55,1.0,None,False,None,None,Tuesday,False,False,Medium
+2026-09-02,Autumn,Pleasant Weather,False,False,55,1.0,None,False,None,None,Wednesday,False,False,Medium
+2026-09-03,Autumn,Pleasant Weather,False,False,55,1.0,None,False,None,None,Thursday,False,False,Medium
+2026-09-04,Autumn,Pleasant Weather,False,False,90,1.5,Janmashtami,True,None,None,Friday,False,True,Very High
+2026-09-05,Autumn,Pleasant Weather,False,False,85,1.3,None,False,None,None,Saturday,True,True,High
+2026-09-06,Autumn,Pleasant Weather,False,False,85,1.3,None,False,None,None,Sunday,True,True,High
+2026-09-07,Autumn,Pleasant Weather,False,False,55,1.0,None,False,None,None,Monday,False,False,Medium
+2026-09-08,Autumn,Pleasant Weather,False,False,55,1.0,None,False,None,None,Tuesday,False,False,Medium
+2026-09-09,Autumn,Pleasant Weather,False,False,55,1.0,None,False,None,None,Wednesday,False,False,Medium
+2026-09-10,Autumn,Pleasant Weather,False,False,55,1.0,None,False,None,None,Thursday,False,False,Medium
+2026-09-11,Autumn,Pleasant Weather,False,False,55,1.0,None,False,None,None,Friday,False,False,Medium
+2026-09-12,Autumn,Pleasant Weather,False,False,65,1.0,None,False,None,None,Saturday,True,False,Medium
+2026-09-13,Autumn,Pleasant Weather,False,False,65,1.0,None,False,None,None,Sunday,True,False,Medium
+2026-09-14,Autumn,Pleasant Weather,False,False,55,1.0,None,False,None,None,Monday,False,False,Medium
+2026-09-15,Autumn,Pleasant Weather,False,False,55,1.0,None,False,None,None,Tuesday,False,False,Medium
+2026-09-16,Autumn,Pleasant Weather,False,False,55,1.0,None,False,None,None,Wednesday,False,False,Medium
+2026-09-17,Autumn,Pleasant Weather,False,False,55,1.0,None,False,None,None,Thursday,False,False,Medium
+2026-09-18,Autumn,Pleasant Weather,False,False,55,1.0,None,False,None,None,Friday,False,False,Medium
+2026-09-19,Autumn,Pleasant Weather,False,False,65,1.0,None,False,None,None,Saturday,True,False,Medium
+2026-09-20,Autumn,Pleasant Weather,False,False,85,1.3,None,False,Nanda Devi Mahotsav,High,Sunday,True,False,High
+2026-09-21,Autumn,Pleasant Weather,False,False,75,1.3,None,False,Nanda Devi Mahotsav,High,Monday,False,False,High
+2026-09-22,Autumn,Pleasant Weather,False,False,75,1.3,None,False,Nanda Devi Mahotsav,High,Tuesday,False,False,High
+2026-09-23,Autumn,Pleasant Weather,False,False,75,1.3,None,False,Nanda Devi Mahotsav,High,Wednesday,False,False,High
+2026-09-24,Autumn,Pleasant Weather,False,False,75,1.3,None,False,Nanda Devi Mahotsav,High,Thursday,False,False,High
+2026-09-25,Autumn,Pleasant Weather,False,False,75,1.3,None,False,Nanda Devi Mahotsav,High,Friday,False,False,High
+2026-09-26,Autumn,Pleasant Weather,False,False,85,1.3,None,False,Nanda Devi Mahotsav,High,Saturday,True,False,High
+2026-09-27,Autumn,Pleasant Weather,False,False,85,1.3,None,False,Nanda Devi Mahotsav,High,Sunday,True,False,High
+2026-09-28,Autumn,Pleasant Weather,False,False,55,1.0,None,False,None,None,Monday,False,False,Medium
+2026-09-29,Autumn,Pleasant Weather,False,False,55,1.0,None,False,None,None,Tuesday,False,False,Medium
+2026-09-30,Autumn,Pleasant Weather,False,False,55,1.0,None,False,None,None,Wednesday,False,False,Medium
+2026-10-01,Autumn,Festival Season,False,False,70,1.3,None,False,None,None,Thursday,False,False,High
+2026-10-02,Autumn,Festival Season,False,False,105,1.5,Gandhi Jayanti,True,None,None,Friday,False,True,Very High
+2026-10-03,Autumn,Festival Season,False,False,100,1.5,None,False,None,None,Saturday,True,True,Very High
+2026-10-04,Autumn,Festival Season,False,False,100,1.5,None,False,None,None,Sunday,True,True,Very High
+2026-10-05,Autumn,Festival Season,False,False,70,1.3,None,False,None,None,Monday,False,False,High
+2026-10-06,Autumn,Festival Season,False,False,70,1.3,None,False,None,None,Tuesday,False,False,High
+2026-10-07,Autumn,Festival Season,False,False,70,1.3,None,False,None,None,Wednesday,False,False,High
+2026-10-08,Autumn,Festival Season,False,False,70,1.3,None,False,None,None,Thursday,False,False,High
+2026-10-09,Autumn,Festival Season,False,False,70,1.3,None,False,None,None,Friday,False,False,High
+2026-10-10,Autumn,Festival Season,False,False,80,1.3,None,False,None,None,Saturday,True,False,High
+2026-10-11,Autumn,Festival Season,False,False,80,1.3,None,False,None,None,Sunday,True,False,High
+2026-10-12,Autumn,Festival Season,False,False,70,1.3,None,False,None,None,Monday,False,False,High
+2026-10-13,Autumn,Festival Season,False,False,70,1.3,None,False,None,None,Tuesday,False,False,High
+2026-10-14,Autumn,Festival Season,False,False,70,1.3,None,False,None,None,Wednesday,False,False,High
+2026-10-15,Autumn,Festival Season,False,False,70,1.3,None,False,None,None,Thursday,False,False,High
+2026-10-16,Autumn,Festival Season,False,False,70,1.3,None,False,None,None,Friday,False,False,High
+2026-10-17,Autumn,Festival Season,False,False,80,1.3,None,False,None,None,Saturday,True,False,High
+2026-10-18,Autumn,Festival Season,False,False,80,1.3,None,False,None,None,Sunday,True,False,High
+2026-10-19,Autumn,Festival Season,False,False,70,1.3,None,False,None,None,Monday,False,False,High
+2026-10-20,Autumn,Festival Season,False,False,85,1.3,Dussehra,True,None,None,Tuesday,False,False,High
+2026-10-21,Autumn,Festival Season,False,False,70,1.3,None,False,None,None,Wednesday,False,False,High
+2026-10-22,Autumn,Festival Season,False,False,70,1.3,None,False,None,None,Thursday,False,False,High
+2026-10-23,Autumn,Festival Season,False,False,70,1.3,None,False,None,None,Friday,False,False,High
+2026-10-24,Autumn,Festival Season,False,False,80,1.3,None,False,None,None,Saturday,True,False,High
+2026-10-25,Autumn,Festival Season,False,False,80,1.3,None,False,None,None,Sunday,True,False,High
+2026-10-26,Autumn,Festival Season,False,False,70,1.3,None,False,None,None,Monday,False,False,High
+2026-10-27,Autumn,Festival Season,False,False,70,1.3,None,False,None,None,Tuesday,False,False,High
+2026-10-28,Autumn,Festival Season,False,False,70,1.3,None,False,None,None,Wednesday,False,False,High
+2026-10-29,Autumn,Festival Season,False,False,70,1.3,None,False,None,None,Thursday,False,False,High
+2026-10-30,Autumn,Festival Season,False,False,70,1.3,None,False,None,None,Friday,False,False,High
+2026-10-31,Autumn,Festival Season,False,False,80,1.3,None,False,None,None,Saturday,True,False,High
+2026-11-01,Autumn,Festival Season,False,False,80,1.3,None,False,None,None,Sunday,True,False,High
+2026-11-02,Autumn,Festival Season,False,False,70,1.3,None,False,None,None,Monday,False,False,High
+2026-11-03,Autumn,Festival Season,False,False,70,1.3,None,False,None,None,Tuesday,False,False,High
+2026-11-04,Autumn,Festival Season,False,False,70,1.3,None,False,None,None,Wednesday,False,False,High
+2026-11-05,Autumn,Festival Season,False,False,70,1.3,None,False,None,None,Thursday,False,False,High
+2026-11-06,Autumn,Festival Season,False,False,70,1.3,None,False,None,None,Friday,False,False,High
+2026-11-07,Autumn,Festival Season,False,False,80,1.3,None,False,None,None,Saturday,True,False,High
+2026-11-08,Autumn,Festival Season,False,False,95,1.5,Diwali,True,None,None,Sunday,True,False,Very High
+2026-11-09,Autumn,Festival Season,False,False,70,1.3,None,False,None,None,Monday,False,False,High
+2026-11-10,Autumn,Festival Season,False,False,70,1.3,None,False,None,None,Tuesday,False,False,High
+2026-11-11,Autumn,Festival Season,False,False,70,1.3,None,False,None,None,Wednesday,False,False,High
+2026-11-12,Autumn,Festival Season,False,False,70,1.3,None,False,None,None,Thursday,False,False,High
+2026-11-13,Autumn,Festival Season,False,False,70,1.3,None,False,None,None,Friday,False,False,High
+2026-11-14,Autumn,Festival Season,False,False,80,1.3,None,False,None,None,Saturday,True,False,High
+2026-11-15,Autumn,Festival Season,False,False,80,1.3,None,False,None,None,Sunday,True,False,High
+2026-11-16,Pleasant,Normal,False,False,50,1.0,None,False,None,None,Monday,False,False,Medium
+2026-11-17,Pleasant,Normal,False,False,50,1.0,None,False,None,None,Tuesday,False,False,Medium
+2026-11-18,Pleasant,Normal,False,False,50,1.0,None,False,None,None,Wednesday,False,False,Medium
+2026-11-19,Pleasant,Normal,False,False,50,1.0,None,False,None,None,Thursday,False,False,Medium
+2026-11-20,Pleasant,Normal,False,False,50,1.0,None,False,None,None,Friday,False,False,Medium
+2026-11-21,Pleasant,Normal,False,False,60,1.0,None,False,None,None,Saturday,True,False,Medium
+2026-11-22,Pleasant,Normal,False,False,60,1.0,None,False,None,None,Sunday,True,False,Medium
+2026-11-23,Pleasant,Normal,False,False,50,1.0,None,False,None,None,Monday,False,False,Medium
+2026-11-24,Pleasant,Normal,False,False,65,1.0,Guru Nanak Jayanti,True,None,None,Tuesday,False,False,Medium
+2026-11-25,Pleasant,Normal,False,False,50,1.0,None,False,None,None,Wednesday,False,False,Medium
+2026-11-26,Pleasant,Normal,False,False,50,1.0,None,False,None,None,Thursday,False,False,Medium
+2026-11-27,Pleasant,Normal,False,False,50,1.0,None,False,None,None,Friday,False,False,Medium
+2026-11-28,Pleasant,Normal,False,False,60,1.0,None,False,None,None,Saturday,True,False,Medium
+2026-11-29,Pleasant,Normal,False,False,60,1.0,None,False,None,None,Sunday,True,False,Medium
+2026-11-30,Pleasant,Normal,False,False,50,1.0,None,False,None,None,Monday,False,False,Medium
+2026-12-01,Pleasant,Normal,False,False,50,1.0,None,False,None,None,Tuesday,False,False,Medium
+2026-12-02,Pleasant,Normal,False,False,50,1.0,None,False,None,None,Wednesday,False,False,Medium
+2026-12-03,Pleasant,Normal,False,False,50,1.0,None,False,None,None,Thursday,False,False,Medium
+2026-12-04,Pleasant,Normal,False,False,50,1.0,None,False,None,None,Friday,False,False,Medium
+2026-12-05,Pleasant,Normal,False,False,60,1.0,None,False,None,None,Saturday,True,False,Medium
+2026-12-06,Pleasant,Normal,False,False,60,1.0,None,False,None,None,Sunday,True,False,Medium
+2026-12-07,Pleasant,Normal,False,False,50,1.0,None,False,None,None,Monday,False,False,Medium
+2026-12-08,Pleasant,Normal,False,False,50,1.0,None,False,None,None,Tuesday,False,False,Medium
+2026-12-09,Pleasant,Normal,False,False,50,1.0,None,False,None,None,Wednesday,False,False,Medium
+2026-12-10,Pleasant,Normal,False,False,50,1.0,None,False,None,None,Thursday,False,False,Medium
+2026-12-11,Pleasant,Normal,False,False,50,1.0,None,False,None,None,Friday,False,False,Medium
+2026-12-12,Pleasant,Normal,False,False,60,1.0,None,False,None,None,Saturday,True,False,Medium
+2026-12-13,Pleasant,Normal,False,False,60,1.0,None,False,None,None,Sunday,True,False,Medium
+2026-12-14,Pleasant,Normal,False,False,50,1.0,None,False,None,None,Monday,False,False,Medium
+2026-12-15,Pleasant,Normal,False,False,50,1.0,None,False,None,None,Tuesday,False,False,Medium
+2026-12-16,Pleasant,Normal,False,False,50,1.0,None,False,None,None,Wednesday,False,False,Medium
+2026-12-17,Pleasant,Normal,False,False,50,1.0,None,False,None,None,Thursday,False,False,Medium
+2026-12-18,Pleasant,Normal,False,False,50,1.0,None,False,None,None,Friday,False,False,Medium
+2026-12-19,Pleasant,Normal,False,False,60,1.0,None,False,None,None,Saturday,True,False,Medium
+2026-12-20,Winter,Winter Rush,False,True,90,1.5,None,False,None,None,Sunday,True,False,Very High
+2026-12-21,Winter,Winter Rush,False,True,80,1.3,None,False,None,None,Monday,False,False,High
+2026-12-22,Winter,Winter Rush,False,True,80,1.3,None,False,None,None,Tuesday,False,False,High
+2026-12-23,Winter,Winter Rush,False,True,80,1.3,None,False,None,None,Wednesday,False,False,High
+2026-12-24,Winter,Winter Rush,False,True,100,1.5,None,False,Christmas & Winter Carnival,High,Thursday,False,False,Very High
+2026-12-25,Winter,Winter Rush,False,True,135,1.5,Christmas,True,Christmas & Winter Carnival,High,Friday,False,True,Very High
+2026-12-26,Winter,Winter Rush,False,True,130,1.5,None,False,Christmas & Winter Carnival,High,Saturday,True,True,Very High
+2026-12-27,Winter,Winter Rush,False,True,130,1.5,None,False,Christmas & Winter Carnival,High,Sunday,True,True,Very High
+2026-12-28,Winter,Winter Rush,False,True,100,1.5,None,False,Christmas & Winter Carnival,High,Monday,False,False,Very High
+2026-12-29,Winter,Winter Rush,False,True,100,1.5,None,False,Christmas & Winter Carnival,High,Tuesday,False,False,Very High
+2026-12-30,Winter,Winter Rush,False,True,100,1.5,None,False,Christmas & Winter Carnival,High,Wednesday,False,False,Very High
+2026-12-31,Winter,Winter Rush,False,True,100,1.5,None,False,Christmas & Winter Carnival,High,Thursday,False,False,Very High

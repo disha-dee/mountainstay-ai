@@ -1,0 +1,25 @@
+{
+    "latitude": 29.420034,
+    "longitude": 79.50346,
+    "generationtime_ms": 1.4058351516723633,
+    "utc_offset_seconds": 0,
+    "timezone": "GMT",
+    "timezone_abbreviation": "GMT",
+    "elevation": 1942.0,
+    "current_units": {
+        "time": "iso8601",
+        "interval": "seconds",
+        "temperature_2m": "\u00b0C",
+        "relative_humidity_2m": "%",
+        "rain": "mm",
+        "weather_code": "wmo code"
+    },
+    "current": {
+        "time": "2026-07-05T11:15",
+        "interval": 900,
+        "temperature_2m": 20.1,
+        "relative_humidity_2m": 95,
+        "rain": 0.1,
+        "weather_code": 53
+    }
+}
