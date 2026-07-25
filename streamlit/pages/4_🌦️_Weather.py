@@ -20,7 +20,7 @@ FROM gold_weather
 ORDER BY weather_time
 """)
 
-st.dataframe(df, use_container_width=True)
+st.dataframe(df, width="stretch")
 
 col1, col2 = st.columns(2)
 
@@ -33,7 +33,7 @@ with col1:
         title="Temperature"
     )
 
-    st.plotly_chart(fig, use_container_width=True)
+    st.plotly_chart(fig, width="stretch")
 
 with col2:
     fig = px.line(
@@ -44,7 +44,7 @@ with col2:
         title="Humidity"
     )
 
-    st.plotly_chart(fig, use_container_width=True)
+    st.plotly_chart(fig, width="stretch")
 
 col3, col4 = st.columns(2)
 
@@ -56,7 +56,7 @@ with col3:
         title="Rain by Weather Condition"
     )
 
-    st.plotly_chart(fig, use_container_width=True)
+    st.plotly_chart(fig, width="stretch")
 
 with col4:
     fig = px.scatter(
@@ -67,4 +67,4 @@ with col4:
         title="Temperature vs Humidity"
     )
 
-    st.plotly_chart(fig, use_container_width=True)
+    st.plotly_chart(fig, width="stretch")

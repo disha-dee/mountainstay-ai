@@ -25,7 +25,7 @@ def load_report():
 
 if st.button(
     "🔄 Generate Business Health Report",
-    use_container_width=True,
+    width="stretch",
 ):
     with st.spinner("Generating AI Report..."):
         st.session_state.business_health = load_report()
@@ -80,7 +80,7 @@ if st.session_state.business_health:
     with left:
         st.plotly_chart(
             health_gauge(score),
-            use_container_width=True,
+            width="stretch",
         )
 
     with right:

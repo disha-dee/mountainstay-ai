@@ -2,7 +2,7 @@ import streamlit as st
 
 
 def render_sidebar():
-    st.sidebar.image("streamlit/assets/logo.png", use_container_width=True)
+    st.sidebar.image("streamlit/assets/logo.png", width="stretch")
 
     st.sidebar.title("🏔️ MountainStay AI")
 
